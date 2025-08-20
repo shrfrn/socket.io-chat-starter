@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css">
+
+    <title>Socket.IO Chat Demo</title>
+</head>
+
+<body onload="onInit()">
+    <h1 class="nickname"></h1>
+    <ul class="chat"></ul>
+
+    <form onsubmit="sendMsg(event)">
+        <input class="msg-box" autofocus autocomplete="off" />
+        <button>Send</button>
+
+        <!-- <select onchange="setTopic()" class="topic">
+                <option value="Love" selected>Love</option>
+                <option value="Politics">Politics</option>
+        </select> -->
+    </form>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+
+</html>
